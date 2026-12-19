@@ -221,3 +221,4 @@ __marimo__/
 .idea/
 setup_driver.py
 config.py
+.vscode/
