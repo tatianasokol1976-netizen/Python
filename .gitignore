@@ -222,3 +222,7 @@ __marimo__/
 setup_driver.py
 config.py
 .vscode/
+allure-results/
+allure-report/
+results/
+final-report/
